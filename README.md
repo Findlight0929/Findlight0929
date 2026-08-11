@@ -20,6 +20,9 @@ web attack detection, behavioral analysis, and AI-assisted alert review.
 - Integrated LLM-assisted alert review and report generation
 - Documented the REST API and system architecture
 
+**Evidence:** [AI analyzer PR #14](https://github.com/accelerator-s/ai_ids_infra/pull/14)
+· [Project report PR #29](https://github.com/accelerator-s/ai_ids_infra/pull/29)
+
 **Technologies:** Python, FastAPI, SQLite, PyShark, tshark
 
 [View repository](https://github.com/accelerator-s/ai_ids_infra)
@@ -33,7 +36,10 @@ rule-based explanations and retrieval-augmented evidence.
 
 - Developed the explanation and retrieval layer
 - Analyzed correct predictions, false positives, and false negatives
-- Achieved 87.3% accuracy and an F1 score of 84.7% on the validation set
+- Achieved 85.1% accuracy and an 82.8% F1 score in 5-fold stratified cross-validation
+
+**Evidence:** [Explainability implementation](https://github.com/Findlight0929/ai-intro-final-project/commit/812f2d3289c1923adf39b7725e3de906ffe29018)
+· [RAG retrieval](https://github.com/Findlight0929/ai-intro-final-project/commit/b2c52c5a937affc4218a82eb71b7ca6be84b7137)
 
 **Technologies:** Python, scikit-learn, TF-IDF, RAG
 
@@ -44,13 +50,17 @@ rule-based explanations and retrieval-augmented evidence.
 An STM32F103 and ESP8266-based voice interaction system with a Flask
 management service.
 
-**Security-related work:**
+**My contributions:**
 
 - Implemented IP blocklisting and API rate limiting
 - Added HTTP security headers
 - Added authenticated access to device management workflows
 
+**Evidence:** [Contribution history](https://github.com/accelerator-s/ai_assistant_stm32/commits?author=Findlight0929)
+
 **Technologies:** C, STM32 HAL, ESP8266, Flask
+
+[View repository](https://github.com/accelerator-s/ai_assistant_stm32)
 
 ## Research Interests
 
