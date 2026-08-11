@@ -1,11 +1,8 @@
 # Yuwen Xu
-Information Security undergraduate at SJTU
-Shanghai, China
-Research and technical interests
-- 🔐 Researching lattice-based signatures for post-quantum blockchain applications
-- 🛡️ Building security tools for network intrusion detection and alert analysis
-- 🤖 Exploring explainable and auditable AI systems
-- 📍 Based in Shanghai, China
+
+Information Security undergraduate at Shanghai Jiao Tong University.
+
+Interested in network security, explainable AI, and post-quantum cryptography.
 
 ## Selected Projects
 
@@ -61,6 +58,21 @@ management service.
 **Technologies:** C, STM32 HAL, ESP8266, Flask
 
 [View repository](https://github.com/accelerator-s/ai_assistant_stm32)
+
+### ML-DSA Reproducibility Lab
+
+A C-based correctness and benchmarking harness for the NIST-standardized
+ML-DSA signature schemes using liboqs.
+
+**Highlights:**
+
+- Tested ML-DSA-44, ML-DSA-65, and ML-DSA-87
+- Added modified-message, modified-signature, and wrong-key rejection tests
+- Built reproducible CMake, CTest, and GitHub Actions workflows
+
+**Technologies:** C, CMake, CTest, liboqs, GitHub Actions
+
+[View repository](https://github.com/Findlight0929/mldsa-reproducibility-lab)
 
 ## Research Interests
 
