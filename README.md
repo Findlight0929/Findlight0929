@@ -1,8 +1,7 @@
-# Hi, I'm Yuwen Xu
-
-I am an Information Security undergraduate at Shanghai Jiao Tong University,
-interested in network security, explainable AI, and post-quantum cryptography.
-
+# Yuwen Xu
+Information Security undergraduate at SJTU
+Shanghai, China
+Research and technical interests
 - 🔐 Researching lattice-based signatures for post-quantum blockchain applications
 - 🛡️ Building security tools for network intrusion detection and alert analysis
 - 🤖 Exploring explainable and auditable AI systems
